@@ -19,9 +19,18 @@ public class Triggerable : ScriptableObject
         }
     }
 
-    public virtual void Open()
+    public virtual void Unlock()
     {
-        
+        locked = false;
+    }
+    public virtual void Lock()
+    {
+        locked = true;
+    }
+
+    public Triggerable CreateRuntimeInstance()
+    {
+        return Instantiate(this);
     }
 
     public bool IsLocked() => locked;

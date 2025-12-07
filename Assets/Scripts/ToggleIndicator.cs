@@ -6,6 +6,7 @@ public class ToggleIndicator : MonoBehaviour
     Color Off = new Color(197, 0, 0);
     Color On = new Color(0, 165, 0);
 
+    // Red/Green light on levers
     public void Start()
     {
         gameObject.GetComponent<Renderer>().material.color = Off;

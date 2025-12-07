@@ -15,10 +15,12 @@ public class TriggerCollide : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Room") && collision.gameObject != parentRoom)
         {
+            // If trigger is colliding with a room that isn't its parent, destroy it. It means that it has already generated a room.
             Destroy(this);
         }
         else if (collision.gameObject.CompareTag("Trigger"))
         {
+            // If there are two triggers in the same place we don't need that.
             Destroy(collision.gameObject);
             Destroy(this);
         }
@@ -26,6 +28,7 @@ public class TriggerCollide : MonoBehaviour
 
     public void Collide()
     {   
+        // Generate new room when you collide with trigger
         bool active = true;
         GameObject[] allRooms = GameObject.FindGameObjectsWithTag("Room");
 
