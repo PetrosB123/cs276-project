@@ -1,11 +1,7 @@
 # Project Title
 
 ## Description
-A brief summary of the project. Include:
-- What the project does
-- Why it exists / its purpose
-- Who it's for
-- Technologies or frameworks used
+- A dungeon explorer with randomly generated rooms from a premade pool. Solve puzzles and collect loot and sell it to move faster through the dungeon.
 
 ---
 
@@ -32,5 +28,5 @@ A brief summary of the project. Include:
 
 ## Attributions
 - Ambient Synth and Guitar by Pioter_m -- https://freesound.org/s/718336/ -- License: Attribution 4.0
-- Click by lebaston100 -- https://freesound.org/s/192272/ -- License: Attribution 4.0
-- Train connect 1.wav by esperar -- https://freesound.org/s/170801/ -- License: Creative Commons 0
+- Click by lebaston100 -- https://freesound.org/s/192272/ -- License: Attribution 4.0 - trimmed and adjusted pitch/volume for gameplay purposes
+- Train connect 1.wav by esperar -- https://freesound.org/s/170801/ -- License: Creative Commons 0 - trimmed and adjusted pitch/volume for gameplay purposes
